@@ -2,6 +2,8 @@
 
 **A programmable, self-hosted Web3 cloud wallet for AI bots.**
 
+**作者 / Author：He Fangsheng (贺方升 / 贺去病; also known as Dosen) · [hequbing.com](https://www.hequbing.com)** — 全部开源项目：[hequbing.com/#works](https://www.hequbing.com/#works)
+
 [Website](https://moneyswitch.dev) · [Watch the demo](https://moneyswitch.dev/videos/technical-demo/) · [Try it](https://moneyswitch.dev/pilot/) · [Contribute a PR](CONTRIBUTING.md#first-pr) · [中文](README.zh-CN.md)
 
 [![MoneySwitch: a programmable Web3 cloud wallet for AI bots. Your cloud. Your wallet. Your rules.](site/assets/img/cloud-wallet-2026-10/cover-en.webp)](https://moneyswitch.dev)
