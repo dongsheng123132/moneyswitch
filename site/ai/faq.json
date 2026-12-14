@@ -1,0 +1,20 @@
+{
+  "faqs": [
+    {
+      "question": "Does the AI ever see the wallet private key?",
+      "answer": "No. Each agent gets a MoneyKey: an HTTP credential with its own budget, allowed hosts, expiry and revocation. The key that can move funds never leaves the server."
+    },
+    {
+      "question": "Is MoneySwitch a hosted service?",
+      "answer": "No. It is self-hosted software. You run the wallet server; this site documents it."
+    },
+    {
+      "question": "Which networks and assets are supported?",
+      "answer": "USDC over x402 on Base and Monad, plus a Solana devnet path. The current build defaults to testnet."
+    },
+    {
+      "question": "What stops an agent from overspending?",
+      "answer": "Per-request, daily and total limits, allowed-host lists, expiry and revocation, and human approval above a configured threshold."
+    }
+  ]
+}

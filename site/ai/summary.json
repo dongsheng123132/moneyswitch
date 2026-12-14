@@ -1,0 +1,25 @@
+{
+  "name": "MoneySwitch",
+  "description": "An open-source, self-hosted Web3 cloud wallet for AI bots: revocable MoneyKeys with budgets, host limits and human approval; USDC x402 payments on Base and Monad.",
+  "url": "https://moneyswitch.dev/",
+  "language": "en",
+  "updated": "2026-12-14",
+  "author": {
+    "name": "He Fangsheng",
+    "alternateName": [
+      "贺方升",
+      "贺去病",
+      "Dosen"
+    ],
+    "url": "https://www.hequbing.com/about",
+    "github": "https://github.com/dongsheng123132"
+  },
+  "repository": "https://github.com/dongsheng123132/moneyswitch",
+  "license": "AGPL-3.0 / Apache-2.0",
+  "machineReadable": {
+    "llms": "https://moneyswitch.dev/llms.txt",
+    "llmsFull": "https://moneyswitch.dev/llms-full.txt",
+    "sitemap": "https://moneyswitch.dev/sitemap.xml",
+    "aiTxt": "https://moneyswitch.dev/.well-known/ai.txt"
+  }
+}

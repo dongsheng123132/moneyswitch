@@ -1,0 +1,15 @@
+{
+  "name": "MoneySwitch",
+  "description": "Self-hosted programmable wallet service for AI agents, with HTTP API and approval workflow.",
+  "url": "https://moneyswitch.dev/",
+  "capabilities": [
+    "per-agent MoneyKeys with budgets and host limits",
+    "human approval above a threshold",
+    "per-key bills and payment outcome records",
+    "x402 USDC settlement on Base and Monad"
+  ],
+  "contact": {
+    "email": "hefangsheng@gmail.com",
+    "github": "https://github.com/dongsheng123132/moneyswitch"
+  }
+}

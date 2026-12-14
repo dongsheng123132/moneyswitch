@@ -1,0 +1,11 @@
+# ai.txt — AI crawler policy for moneyswitch.dev
+# Site owner: He Fangsheng (贺方升), public brand name Hequbing (贺去病 / Dosen)
+# Machine summary: https://moneyswitch.dev/ai/summary.json
+
+User-agent: *
+Allow: /
+Allow: /ai/
+Allow: /llms.txt
+Allow: /llms-full.txt
+Content-Signals: search=allow, ai-input=allow
+Contact: hefangsheng@gmail.com

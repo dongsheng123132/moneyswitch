@@ -1,0 +1,44 @@
+# MoneySwitch
+
+> An open-source, self-hosted Web3 cloud wallet for AI bots: give each agent a revocable MoneyKey with budgets, allowed hosts and human approval. The private key never reaches the AI. USDC x402 payments on Base and Monad.
+
+## Pages
+
+- [Home](https://moneyswitch.dev/): what it is and why agent payments need authorization, not just settlement
+- [Pilot](https://moneyswitch.dev/pilot/): try it
+- [Technical demo](https://moneyswitch.dev/videos/technical-demo/): the full payment path on camera
+- [Contribute](https://moneyswitch.dev/contribute/): how to send a first PR
+- [Blog](https://moneyswitch.dev/blog/): implementation notes
+- [QDay Aevum](https://moneyswitch.dev/qday/): the testnet settlement track
+- [Source](https://github.com/dongsheng123132/moneyswitch): AGPL-3.0 / Apache-2.0
+- [Author](https://www.hequbing.com/about): He Fangsheng (贺方升 / 贺去病 / Dosen)
+
+## Boundaries
+
+- Self-hosted: you run the server; this site is documentation, not a hosted custody service.
+- Testnet by default in the current build.
+
+Last updated: 2026-12-14. This file is a navigation aid; it does not claim any platform has indexed or cited the site.
+
+## All pages
+
+- [https://moneyswitch.dev/](https://moneyswitch.dev/)
+- [https://moneyswitch.dev/blog/](https://moneyswitch.dev/blog/)
+- [https://moneyswitch.dev/blog/agent-wallet-trial/](https://moneyswitch.dev/blog/agent-wallet-trial/)
+- [https://moneyswitch.dev/blog/agent-wallet-trial/zh/](https://moneyswitch.dev/blog/agent-wallet-trial/zh/)
+- [https://moneyswitch.dev/blog/cloud-wallet-for-ai-bots/](https://moneyswitch.dev/blog/cloud-wallet-for-ai-bots/)
+- [https://moneyswitch.dev/blog/cloud-wallet-for-ai-bots/zh/](https://moneyswitch.dev/blog/cloud-wallet-for-ai-bots/zh/)
+- [https://moneyswitch.dev/blog/metropolis-2026-11/](https://moneyswitch.dev/blog/metropolis-2026-11/)
+- [https://moneyswitch.dev/blog/metropolis-2026-11/zh/](https://moneyswitch.dev/blog/metropolis-2026-11/zh/)
+- [https://moneyswitch.dev/blog/one-wallet-many-agents/](https://moneyswitch.dev/blog/one-wallet-many-agents/)
+- [https://moneyswitch.dev/blog/one-wallet-many-agents/zh/](https://moneyswitch.dev/blog/one-wallet-many-agents/zh/)
+- [https://moneyswitch.dev/blog/qwen-agent-pays-nansen/](https://moneyswitch.dev/blog/qwen-agent-pays-nansen/)
+- [https://moneyswitch.dev/blog/qwen-agent-pays-nansen/zh/](https://moneyswitch.dev/blog/qwen-agent-pays-nansen/zh/)
+- [https://moneyswitch.dev/blog/zh/](https://moneyswitch.dev/blog/zh/)
+- [https://moneyswitch.dev/contribute/](https://moneyswitch.dev/contribute/)
+- [https://moneyswitch.dev/contribute/zh/](https://moneyswitch.dev/contribute/zh/)
+- [https://moneyswitch.dev/pilot/](https://moneyswitch.dev/pilot/)
+- [https://moneyswitch.dev/pilot/zh/](https://moneyswitch.dev/pilot/zh/)
+- [https://moneyswitch.dev/videos/](https://moneyswitch.dev/videos/)
+- [https://moneyswitch.dev/videos/pitch/](https://moneyswitch.dev/videos/pitch/)
+- [https://moneyswitch.dev/videos/technical-demo/](https://moneyswitch.dev/videos/technical-demo/)
