@@ -186,3 +186,13 @@ node scripts/deploy-smoke.mjs   # the built bundle, in a disposable directory
 Offline tests verify real signatures with simulated settlement; real chain payments and a deployed HTTPS/persistence setup need their own acceptance run. Every external route is listed in `apps/server/test/unit/route-inventory.test.ts`.
 
 Server, core and Dashboard: AGPL-3.0-only. `apps/demo-seller` and `apps/qwen-agent`: Apache-2.0 (`apps/qwen-agent` is left as it is and not maintained). See each package's LICENSE.
+
+<!-- xlink:related -->
+
+## 相关项目
+
+- [chain-audit-cli](https://github.com/dongsheng123132/chain-audit-cli): 零签名、零私钥的多链对账 CLI：把公开地址或交易哈希变成带区块高度、RPC 数据源与原始响应 SHA-256 的报告。查不到就写未知，不写 0。
+- [BTC 量子雷达](https://github.com/dongsheng123132/btc-quantum-radar): 零依赖、零私钥、纯只读的比特币公钥量子暴露体检与原始区块金丝雀监控。在线版输入公钥或地址即可看到四态结论。
+- [Reclaim 钱包自救](https://github.com/dongsheng123132/reclaim-wallet-rescue): 全本地运行的自有钱包自救工具：扫描本机散落的助记词碎片、恢复乱序或错词助记词、盘点多链资产并预演撤离。默认只读，报告只输出指纹。
+
+全部项目见[官网项目索引](https://www.hequbing.com/#p-moneyswitch)。
